@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Expense Splitter</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Daily Expense Splitter</h1>
+
+    <!-- Auth Section -->
+    <div id="auth-section">
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Email" />
+      <input type="password" id="loginPassword" placeholder="Password" />
+      <button onclick="login()">Login</button>
+
+      <h2>Signup</h2>
+      <input type="text" id="signupName" placeholder="Name" />
+      <input type="email" id="signupEmail" placeholder="Email" />
+      <input type="password" id="signupPassword" placeholder="Password" />
+      <button onclick="signup()">Signup</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" style="display:none;">
+      <h2>Dashboard</h2>
+      <p id="welcome"></p>
+
+      <h3>Create Group</h3>
+      <input type="text" id="groupName" placeholder="Group name" />
+      <button onclick="createGroup()">Create</button>
+
+      <h3>Add Expense</h3>
+      <input type="number" id="amount" placeholder="Amount" />
+      <input type="text" id="desc" placeholder="Description" />
+      <input type="text" id="groupId" placeholder="Group ID" />
+      <button onclick="addExpense()">Add</button>
+
+      <h3>Balance</h3>
+      <input type="text" id="balanceGroupId" placeholder="Group ID" />
+      <button onclick="getBalance()">Check Balance</button>
+      <div id="balance"></div>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
